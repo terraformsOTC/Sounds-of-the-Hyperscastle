@@ -1,0 +1,11 @@
+{
+  "hypermage": {
+    "inspiration": "Radiohead - Kid A",
+    "keyFamily": "aeolian",
+    "tempoModifier": -15,
+    "mood": "dark",
+    "voicePreference": "perlin-pad",
+    "notes": "Ambient, textural, experimental electronic"
+  }
+}
+

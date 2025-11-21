@@ -1,0 +1,14 @@
+export const mainnetContracts = {
+  terraforms: '0x4E1f41613c9084FdB9E34E11fAE9412427480e56',
+  terraformsDataV1: '0xB51A3bB80d50A3153C1b63B0E38FC200676f5bA5',
+  terraformsTokenUriV1: '0x5321227601455CbE80ef3cBa294A653ae6B806E8',
+  terraformsSvgV1: '0xdAEd2769F8F26bb32662216A864337a0E5C4A733',
+  terraformsHelpersV1: '0xF04BFF7fa428211C80b136F4B92c119447DA6E95',
+  terraformsDataV2: '0x8aF860C8F157F4E3B6A54913BFA6Bb96ab2605C2',
+  terraformsTokenUriV2: '0xfcA647387E28e73E291DD90e7b09fA32bCBB2604',
+  terraformsSvgV2: '0x6aAc2884572A881e5F08c04e889909CD38a66145',
+  terraformsHelpersV2: '0xD4E7191539C4458f37EDFD0F03338672426f9598',
+  terraformsBeaconV2: '0x331512A28A4cF80221aF949B5d43041fF0FC7f01',
+} as const;
+
+export type TerraformsContractKey = keyof typeof mainnetContracts;
